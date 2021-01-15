@@ -9,3 +9,6 @@ Dear team,
 |2|Jyeshta|Pet Feeding Bot|043
 |3|Chetan|Pet Feeding Bot|022
 |4|Rahul|Pet Feeding Bot|041
+
+
+![nnn](https://upload.wikimedia.org/wikipedia/commons/8/86/Quori_socially_interactive_robot_platform_IMG_20200219_165323219_02.jpg)
