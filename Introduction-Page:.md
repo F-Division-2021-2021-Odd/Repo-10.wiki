@@ -14,3 +14,6 @@ Dear team,
 ![nnn](https://upload.wikimedia.org/wikipedia/commons/8/86/Quori_socially_interactive_robot_platform_IMG_20200219_165323219_02.jpg)
 
 
+![nnn](https://github.com/F-Division-2021-2021-Odd/Repo-10/blob/main/ro.jpg?raw=true)
+
+
