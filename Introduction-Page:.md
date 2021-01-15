@@ -1,4 +1,4 @@
-* 1. 1. > # Engineering Exploration
+ # Engineering Exploration
 ## Project Management
 ### Need Statement
 Dear team,
