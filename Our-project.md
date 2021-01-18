@@ -12,7 +12,7 @@ A pet feeding bot which can be controlled from anywhere in the world.This robo f
 |01|arduino board| |An open source electronics prototyping platform based on fexible,easy-to-use hardware and software.|https://www.arduino.cc/en/guide/introduction|
 |02|jumper wire| |An electrical wire,or group of them in a cable,with a connector or pin at each end,which is normally used to interconnect the components oa a breadboard or other prototype.|https://en.m.wikipedia.org/wiki/Jump_wire|
 |03|bread board| |A contruction base for prototyping of electronics.|https://en.m.wikipedia.org/wiki/Breadboard|
-|04|real time sensor| |A interfaces,processing,specific operating system support that are significant enablers of the industrial IoT paradigm.| |
+|04|real time sensor| |A interfaces,processing,specific operating system support that are significant enablers of the industrial IoT paradigm.|https://www.mdpi.com/journal/sensors/special_issues/industrial_IoT|
 |05| |dc gear|A electric motor coupled with gear train.|https://www.islproducts.com/design-notes/dc-motor-dc-gear-motor-basics/|
 |06|buzzer| |Buzzer consists of an outside case with two pins to attach it to power and ground.when currect is applied to the buzzer it  causes the ceramic disk to contract and expand which causes surrounding disk to vibrate and that sound is heard| |
 |07| |steel bowl|A steel bowl is a round dish or container typically used to prepare and serve food|https://www.google.com/search?q=steel+bowl+principle&oq=steel+bowl+prinicipl&aqs=chrome.1.69i57j33i10i160.11444j0j9&client=ms-android-oneplus-rvo3&sourceid=chrome-mobile&ie=UTF-8|
