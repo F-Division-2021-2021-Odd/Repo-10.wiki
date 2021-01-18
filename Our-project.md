@@ -20,4 +20,4 @@ A pet feeding bot which can be controlled from anywhere in the world.This robo f
 |09|buttons| | | |
 |10| |shutter| |https://www.lexico.com/definition/shutter |
 |11| |food| | |
-|12| |nuts and bolts| | https://www.google.com/search?q=nuts+and+bolts&oq=nuts+and+bolts&aqs=chrome..69i57j46i175i199j0j0i457j0i67.3265j0j7&client=ms-android-oneplus-rvo3&sourceid=chrome-mobile&ie=UTF-8&dlnr=1&sei=or8FYKSyJ_Odmgeg36_wCA|
+|12| |nuts and bolts|Nut is a type of fastener with a threaded hole.nuts are always used in conjunction with a malting bolt  to fasten multiple parts together| https://www.google.com/search?q=nuts+and+bolts&oq=nuts+and+bolts&aqs=chrome..69i57j46i175i199j0j0i457j0i67.3265j0j7&client=ms-android-oneplus-rvo3&sourceid=chrome-mobile&ie=UTF-8&dlnr=1&sei=or8FYKSyJ_Odmgeg36_wCA|
