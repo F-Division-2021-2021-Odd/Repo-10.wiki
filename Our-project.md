@@ -18,3 +18,6 @@ A pet feeding bot which can be controlled from anywhere in the world.This robo f
 |07| |steel bowl| | |
 |08| |external body| | |
 |09|buttons| | | |
+|10| |shutter| | |
+|11| |food| | |
+|12| |nuts and bolts| | |
