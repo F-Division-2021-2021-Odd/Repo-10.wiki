@@ -4,12 +4,12 @@ A pet feeding bot which can be controlled from anywhere in the world.This robo f
 
 
 
-|sl.no |Components or parts used |Mechanical/working principle identified|           Links       |
+|Sl.no |Components or parts used |Mechanical/working principle identified|           Links       |
 |------|-------------------------|---------------------------------------|-----------------------|
 
 |      |Electronics |Mechanical  |                                       |                       |
 |------|------------|------------| --------------------------------------|---------------------- |
-|01|arduino board| |An open source electronics prototyping platform based on fexible,easy-to-use hardware and software.|https://www.arduino.cc/en/guide/introduction|
+|01|Arduino board| |An open source electronics prototyping platform based on fexible,easy-to-use hardware and software.|https://www.arduino.cc/en/guide/introduction|
 |02|jumper wire| |An electrical wire,or group of them in a cable,with a connector or pin at each end,which is normally used to interconnect the components oa a breadboard or other prototype.|https://en.m.wikipedia.org/wiki/Jump_wire|
 |03|bread board| |A contruction base for prototyping of electronics.|https://en.m.wikipedia.org/wiki/Breadboard|
 |04|real time sensor| |A interfaces,processing,specific operating system support that are significant enablers of the industrial IoT paradigm.|https://www.mdpi.com/journal/sensors/special_issues/industrial_IoT|
