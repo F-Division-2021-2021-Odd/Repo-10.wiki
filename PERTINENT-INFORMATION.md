@@ -1,10 +1,5 @@
-# LINKS COLLECTED ON PET FEEDING BOT
-|LINKS COLLECTED REGARDING PET FEEDING BOT |
-|------------------------------------------|
-|JYESHTA| 
-|SHRIGOURI|
-|CHETAN|
-|RAHUL|
+# ABOUT PET FEEDING ROBOT
+
 
 1-https://youtu.be/8A-mBE1_eCQ
 
