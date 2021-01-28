@@ -36,5 +36,13 @@ QUESTI0N AND ANSWER
 |||||
 
 
+BASIC SURVEY AND REQUIREMENTS
+|Sl.no.|Observation for survey|Requirements|
+|------|----------------------|------------|
+||||
+||||
+||||
+|||| 
+
 
 
