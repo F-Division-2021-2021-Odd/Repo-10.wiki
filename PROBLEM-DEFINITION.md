@@ -27,7 +27,13 @@
 |SEMI AUTOMATIC|WEIGHT[3-4 kg]|            |
 |HYGIENIC|WORKING CONTINUOUSLY|
    
-
+QUESTI0N AND ANSWER
+|Sl.no.|Questions|Answer|O/F/C|
+|------|---------|------|-----|
+|||||
+|||||
+|||||
+|||||
 
 
 
